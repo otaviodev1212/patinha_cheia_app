@@ -1,17 +1,54 @@
-# meu_app
+# 🐾 Patinha Cheia
 
-A new Flutter project.
+Aplicativo Flutter para controle de alimentação de gatos, desenvolvido para uso pessoal e como projeto de estudo de Dart/Flutter.
 
-## Getting Started
+O app simula o controle de um alimentador automático de ração, com uma interface moderna e animada. Está preparado para futuramente se conectar a um ESP32 via Bluetooth ou Wi-Fi.
 
-This project is a starting point for a Flutter application.
+## ✨ Funcionalidades
 
-A few resources to get you started if this is your first Flutter project:
+- Splash screen animada com logo e nome (estilo Duolingo)
+- Tela principal com botão de ligar/desligar a alimentação
+- Simulação de conexão Bluetooth com o ESP32
+- Trava de segurança: só permite alimentar se estiver conectado
+- Feedback visual com cores e textos que mudam conforme o estado
+- Histórico da última ação com horário
+- Ícone personalizado e fontes Poppins/Nunito
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🚧 Próximas Funcionalidades
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Navbar (Home, Histórico, Timer, Perfil)
+- Modo escuro
+- Medidor de ração
+- Timer automático de 10s
+- Foto de perfil
+- Integração real com ESP32 (Bluetooth/Wi-Fi)
+
+## 🛠️ Tecnologias
+
+- Flutter
+- Dart
+- Google Fonts
+- Flutter Launcher Icons
+
+## 🎨 Identidade Visual
+
+- Laranja principal: `#F25C05`
+- Fundo creme: `#FFFDF9`
+- Estilo clean inspirado no Duolingo
+
+## 📂 Estrutura
+
+```text
+lib/
+├── main.dart
+└── screens/
+    ├── tela_splash.dart
+    └── tela_alimentador.dart
+assets/
+└── icone.png
+```
+
+## 🚀 Como Rodar
+
+flutter pub get
+flutter run
