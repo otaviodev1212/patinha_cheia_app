@@ -1,7 +1,13 @@
-# Diz ao GitHub para não contar essas pastas como código do projeto
+# Força o Dart a ser detectado como a linguagem principal
+*.dart linguist-detectable=true
+
+# Ignora os arquivos C++ gerados pelas pastas de desktop
+*.cpp linguist-detectable=false
+*.cc linguist-detectable=false
+*.h linguist-detectable=false
+
+# Garante que as pastas nativas não contem como código "seu"
 linux/** linguist-vendored
 macos/** linguist-vendored
 windows/** linguist-vendored
 web/** linguist-vendored
-android/** linguist-vendored
-ios/** linguist-vendored
